@@ -1,0 +1,513 @@
+{
+  "fiches": [
+    {
+      "id": "8d2c6a1e-1f3b-4b8e-9a51-0c7e2b9d4a01",
+      "slug": "faux-vote-de-concours-sur-whatsapp-a1f3",
+      "statut": "publiee",
+      "titre": "Faux vote de concours sur WhatsApp",
+      "accroche": "Un proche vous demande de voter pour un concours. En réalité, on cherche à voler votre compte WhatsApp.",
+      "canal": "whatsapp",
+      "scenario": "Vous recevez un message WhatsApp d’un contact que vous connaissez. Il vous demande de voter pour une personne dans un concours, par exemple de danse. Le lien ouvre une page de vote qui vous demande votre numéro de téléphone, puis un code. Ce code permet en fait à un escroc de connecter votre compte WhatsApp à son propre téléphone.",
+      "signes": [
+        "Un proche vous demande soudain de voter pour un concours.",
+        "La page de vote demande votre numéro de téléphone.",
+        "On vous demande de saisir un code dans les réglages de WhatsApp."
+      ],
+      "reflexes": [
+        "Ne donnez jamais un code reçu par SMS ou WhatsApp.",
+        "Appelez votre proche pour vérifier que c’est bien lui.",
+        "En cas de doute, ne cliquez pas sur le lien."
+      ],
+      "si_victime": [
+        "Dans WhatsApp, ouvrez « Appareils connectés » et supprimez tout appareil inconnu.",
+        "Prévenez vos contacts que votre compte a été piraté.",
+        "Vérifiez votre numéro, votre adresse e-mail et la vérification en deux étapes."
+      ],
+      "quiz": [
+        {
+          "question": "Votre nièce vous écrit sur WhatsApp : « Vote pour mon amie au concours de danse ! » avec un lien. Que faites-vous ?",
+          "choix": [
+            "Je clique et je vote, c’est ma nièce.",
+            "Je l’appelle pour vérifier que c’est bien elle qui a écrit.",
+            "Je transfère le lien à mes amis pour l’aider."
+          ],
+          "bonne_reponse": 1,
+          "explication": "Le message vient souvent d’un compte déjà piraté. Un simple appel permet de vérifier avant de cliquer."
+        },
+        {
+          "question": "La page de vote vous demande d’entrer un code reçu par SMS. Que se passe-t-il si vous le donnez ?",
+          "choix": [
+            "Un escroc peut prendre le contrôle de votre compte WhatsApp.",
+            "Votre vote est simplement validé.",
+            "Vous recevez un cadeau de participation."
+          ],
+          "bonne_reponse": 0,
+          "explication": "Ce code sert à connecter votre compte à un nouvel appareil : celui de l’escroc."
+        },
+        {
+          "question": "Vous pensez que votre compte a été piraté. Quel est le premier réflexe ?",
+          "choix": [
+            "Attendre quelques jours pour voir si cela s’arrange.",
+            "Supprimer l’application de votre téléphone.",
+            "Vérifier les appareils connectés et supprimer ceux que vous ne connaissez pas."
+          ],
+          "bonne_reponse": 2,
+          "explication": "Retirer l’appareil inconnu coupe l’accès de l’escroc. Prévenez ensuite vos contacts."
+        }
+      ],
+      "source_url": "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/actualites/vigilance-faux-vote-whatsapp",
+      "source_titre": "Hameçonnage aux faux votes pour des concours sur WhatsApp",
+      "source_date": "2026-10-27 17:11:57",
+      "modele": "exemple rédigé à la main",
+      "created_at": "2026-12-02T08:00:00.000Z"
+    },
+    {
+      "id": "3b7f0e52-6c1d-4f0a-8e3b-2d9a5c1f7b02",
+      "slug": "faux-remboursement-d-impot-b7c2",
+      "statut": "publiee",
+      "titre": "Faux remboursement d’impôt par SMS ou e-mail",
+      "accroche": "Un message vous annonce un remboursement d’impôt. C’est un piège pour voler vos coordonnées bancaires.",
+      "canal": "sms",
+      "scenario": "Vous recevez un SMS ou un e-mail qui ressemble à un message des impôts. Il annonce un montant précis à vous rembourser et vous presse de cliquer sur un lien. Le lien ouvre un faux site qui vous demande vos identifiants ou votre carte bancaire.",
+      "signes": [
+        "Un montant précis pour paraître crédible.",
+        "Un ton pressant : « dernier délai », « à valider aujourd’hui ».",
+        "Un lien à cliquer pour recevoir l’argent."
+      ],
+      "reflexes": [
+        "Ne cliquez pas sur le lien du message.",
+        "Tapez vous-même l’adresse officielle des impôts dans votre navigateur.",
+        "Ne donnez jamais vos coordonnées bancaires après un message non demandé."
+      ],
+      "si_victime": [
+        "Contactez l’administration fiscale par ses canaux officiels.",
+        "Si vous avez donné votre carte, appelez votre banque pour la faire opposer."
+      ],
+      "quiz": [
+        {
+          "question": "Vous recevez ce SMS : « Impôts : un remboursement de 247,90 € vous attend, validez avant ce soir ». Que faites-vous ?",
+          "choix": [
+            "Je clique vite, sinon je perds l’argent.",
+            "Je réponds au SMS pour demander des précisions.",
+            "Je ne clique pas et je vérifie sur mon espace officiel."
+          ],
+          "bonne_reponse": 2,
+          "explication": "L’urgence est un piège classique. Votre espace officiel vous dit si un remboursement existe vraiment."
+        },
+        {
+          "question": "Comment recevez-vous un vrai remboursement d’impôt ?",
+          "choix": [
+            "Il arrive automatiquement sur le compte bancaire déjà connu des impôts.",
+            "Il faut payer de petits frais en ligne pour le débloquer.",
+            "Il faut confirmer avec sa carte bancaire."
+          ],
+          "bonne_reponse": 0,
+          "explication": "Aucun paiement ni aucune carte bancaire ne vous seront demandés pour un remboursement."
+        },
+        {
+          "question": "Le message porte le logo et les couleurs des impôts. Est-ce une preuve qu’il est vrai ?",
+          "choix": [
+            "Oui, le logo officiel ne peut pas être copié.",
+            "Non, les escrocs copient facilement les logos et le ton de l’administration.",
+            "Oui, si le message contient mon prénom."
+          ],
+          "bonne_reponse": 1,
+          "explication": "Un logo se copie en quelques secondes. Seul le passage par le site officiel est sûr."
+        }
+      ],
+      "source_url": "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/actualites/remboursement-impot-hameconnage",
+      "source_titre": "Remboursement d’impôt : attention aux tentatives d’hameçonnage",
+      "source_date": "2026-07-15 10:00:00",
+      "modele": "exemple rédigé à la main",
+      "created_at": "2026-12-02T08:00:00.000Z"
+    },
+    {
+      "id": "c41a9d77-0b2e-4d6f-a3c8-5e1b7f2d9c03",
+      "slug": "arnaques-aux-achats-de-fin-d-annee-c41a",
+      "statut": "brouillon",
+      "titre": "Arnaques aux achats de fin d’année",
+      "accroche": "Black Friday et fêtes : les fausses promotions et les faux livreurs se multiplient.",
+      "canal": "site_web",
+      "scenario": "Pendant les fêtes, vous voyez une promotion bien moins chère que partout ailleurs. Un compte à rebours vous pousse à payer vite. Parfois, un SMS d’un faux livreur vous demande aussi de rappeler un numéro pour « votre livraison ». Le colis n’arrive jamais, ou le numéro est surtaxé.",
+      "signes": [
+        "Un prix beaucoup plus bas que partout ailleurs.",
+        "Un compte à rebours qui vous presse de payer.",
+        "Un SMS de livreur qui demande de rappeler un numéro inconnu."
+      ],
+      "reflexes": [
+        "Prenez le temps de vérifier le vendeur avant de payer.",
+        "Rappelez le transporteur avec le numéro de son site officiel.",
+        "Vérifiez l’adresse de l’expéditeur : un seul caractère peut changer."
+      ],
+      "si_victime": [],
+      "quiz": [
+        {
+          "question": "Vous recevez un SMS : « Votre colis est bloqué, rappelez le 08 99… ». Que faites-vous ?",
+          "choix": [
+            "Je cherche le numéro officiel du transporteur sur son site.",
+            "Je rappelle tout de suite le numéro indiqué.",
+            "Je réponds au SMS avec mon adresse."
+          ],
+          "bonne_reponse": 0,
+          "explication": "Ces numéros sont souvent surtaxés. Le numéro du site officiel est le seul fiable."
+        },
+        {
+          "question": "Une télévision est vendue 70 % moins cher que partout ailleurs, avec un compte à rebours. Que pensez-vous ?",
+          "choix": [
+            "C’est une affaire, je paie avant la fin du compte à rebours.",
+            "C’est suspect : je vérifie le vendeur avant d’acheter.",
+            "Je donne mon numéro de carte pour réserver."
+          ],
+          "bonne_reponse": 1,
+          "explication": "Une offre trop belle et un compte à rebours servent à vous empêcher de réfléchir."
+        },
+        {
+          "question": "Un e-mail promotionnel vient de « servlce-client@… ». Qu’est-ce qui doit vous alerter ?",
+          "choix": [
+            "Rien, l’adresse a l’air normale.",
+            "Le mot « client » dans l’adresse.",
+            "Une lettre a été remplacée : un « l » à la place du « i »."
+          ],
+          "bonne_reponse": 2,
+          "explication": "Les escrocs changent souvent un seul caractère pour imiter une vraie adresse."
+        }
+      ],
+      "source_url": "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/actualites/7-conseils-pour-eviter-les-cyberescroqueries",
+      "source_titre": "Black Friday et fêtes de fin d’année 2026 : 7 conseils pour éviter les cyber-arnaques",
+      "source_date": "2026-11-09 15:00:00",
+      "modele": "exemple rédigé à la main",
+      "created_at": "2026-12-02T08:00:00.000Z"
+    },
+    {
+      "titre": "Faux sites et faux messages de l'administration",
+      "accroche": "Des escrocs imitent l'administration pour voler votre argent ou vos informations.",
+      "canal": "site_web",
+      "scenario": "Vous cherchez sur Internet comment refaire votre carte grise. Vous cliquez sur le premier site proposé, qui demande un paiement. Plus tard, un abonnement caché est prélevé, ou le service n'est jamais rendu. Vous pouvez aussi recevoir un message « des Impôts » qui réclame vos coordonnées bancaires.",
+      "signes": [
+        "Le site demande de l'argent pour une démarche administrative.",
+        "Un message des Impôts, de la CAF ou d'Ameli vous presse d'agir vite.",
+        "On vous demande vos coordonnées bancaires, un mot de passe ou une copie de vos papiers.",
+        "Le message parle d'une mise à jour, d'un paiement ou d'un remboursement."
+      ],
+      "reflexes": [
+        "Passez toujours par le site officiel : https://www.service-public.gouv.fr/",
+        "Ne cliquez pas sur les liens (adresses sur lesquelles on clique) des messages douteux.",
+        "Appelez vous-même l'organisme, ou allez sur votre espace personnel officiel.",
+        "Utilisez un mot de passe long et différent pour chaque compte."
+      ],
+      "si_victime": [
+        "Ne répondez plus au message ni à l'appel.",
+        "Contactez vous-même le service concerné, par téléphone ou via votre espace personnel officiel.",
+        "Consultez les conseils du site Cybermalveillance.gouv.fr."
+      ],
+      "quiz": [
+        {
+          "question": "Vous recevez un SMS de la CAF. Il demande une mise à jour urgente via un lien. Que faites-vous ?",
+          "choix": [
+            "Je clique sur le lien pour régler vite le problème.",
+            "Je ne clique pas et je vais moi-même sur mon espace CAF officiel.",
+            "Je réponds au SMS pour demander plus d'explications."
+          ],
+          "bonne_reponse": 1,
+          "explication": "Les escrocs imitent la CAF et pressent d'agir vite. Vérifiez toujours par vous-même auprès de l'organisme officiel."
+        },
+        {
+          "question": "Vous voulez faire une démarche administrative en ligne. Quel site utilisez-vous ?",
+          "choix": [
+            "Le premier site qui apparaît dans les résultats de recherche.",
+            "Un site qui propose de tout faire à ma place contre paiement.",
+            "Le site officiel service-public.gouv.fr."
+          ],
+          "bonne_reponse": 2,
+          "explication": "Service-public.gouv.fr est le site officiel de l'administration. Certains sites bien placés cachent un abonnement ou volent vos informations."
+        },
+        {
+          "question": "Un appel « des Impôts » vous demande votre numéro de carte bancaire. Est-ce normal ?",
+          "choix": [
+            "Oui, si la personne connaît déjà mon nom et mon adresse.",
+            "Non, aucune administration ne demande cela.",
+            "Oui, si c'est pour me verser un remboursement."
+          ],
+          "bonne_reponse": 1,
+          "explication": "Aucune administration ne vous demande vos informations bancaires ou vos mots de passe. Raccrochez et contactez vous-même le service."
+        }
+      ],
+      "id": "5e5e17e8-e167-4bcd-9d0c-75315b95d64b",
+      "slug": "faux-sites-et-faux-messages-de-l-administration-5f88",
+      "statut": "publiee",
+      "source_url": "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/actualites/faire-ses-demarches-administratives-en-ligne-en-evitant-les-pieges",
+      "source_titre": "Faire ses démarches administratives en ligne en évitant les pièges",
+      "source_date": "2026-07-09 10:58:00",
+      "modele": "claude-opus-5-5",
+      "created_at": "2026-12-02T07:50:25.733Z"
+    },
+    {
+      "titre": "Faux placement financier qui promet de gros gains",
+      "accroche": "Un faux conseiller vous propose un placement sans risque, puis garde votre argent.",
+      "canal": "reseaux_sociaux",
+      "scenario": "Vous voyez une publicité ou recevez un message proposant un placement très rentable. Un conseiller sympathique vous appelle souvent et gagne votre confiance. Votre premier versement semble rapporter vite, alors il vous pousse à verser davantage. Quand vous voulez récupérer votre argent, on vous réclame des taxes, puis plus personne ne répond.",
+      "signes": [
+        "Le placement est présenté « sans risque » avec des gains élevés et rapides.",
+        "L'offre est réservée à quelques « privilégiés » ou limitée dans le temps.",
+        "Le conseiller vous presse d'investir tout de suite.",
+        "On vous demande de payer des taxes pour récupérer votre argent."
+      ],
+      "reflexes": [
+        "Prenez le temps de réfléchir. Ne signez rien dans la précipitation.",
+        "Ne versez pas d'argent et ne donnez pas votre numéro de carte bancaire.",
+        "N'installez pas d'application (programme sur téléphone) à la demande du conseiller.",
+        "Appelez vous-même votre banque ou Épargne Info Service de l'AMF au 01 53 45 62 00."
+      ],
+      "si_victime": [
+        "Arrêtez tout échange avec l'escroc.",
+        "Demandez vite à votre banque de faire opposition au virement.",
+        "Gardez les preuves et portez plainte. France Victimes vous aide gratuitement au 116 006.",
+        "Méfiez-vous de ceux qui proposent de récupérer votre argent : ce sont souvent d'autres escrocs."
+      ],
+      "quiz": [
+        {
+          "question": "Vous recevez un message proposant un placement sans risque qui rapporte beaucoup. Que faites-vous ?",
+          "choix": [
+            "Vous versez une petite somme, comme 200 €, pour essayer.",
+            "Vous ne répondez pas et vérifiez auprès de l'AMF ou de votre banque.",
+            "Vous rappelez le numéro indiqué dans le message pour en savoir plus."
+          ],
+          "bonne_reponse": 1,
+          "explication": "Un placement sans risque avec de gros gains est un signe d'arnaque. Contactez vous-même un organisme fiable pour vérifier."
+        },
+        {
+          "question": "Le conseiller vous demande de payer des taxes pour récupérer vos gains. Que penser ?",
+          "choix": [
+            "Il faut payer vite pour ne pas perdre ses gains.",
+            "C'est normal, tous les placements ont des frais.",
+            "C'est un signe d'escroquerie, il ne faut rien payer."
+          ],
+          "bonne_reponse": 2,
+          "explication": "Réclamer des taxes pour rendre votre argent est une ruse classique des escrocs. Ne versez plus rien."
+        },
+        {
+          "question": "Après l'arnaque, une société propose de récupérer votre argent. Que faites-vous ?",
+          "choix": [
+            "Vous acceptez, car vous voulez retrouver vos économies.",
+            "Vous payez seulement si elle semble sérieuse.",
+            "Vous refusez, car ce sont souvent d'autres escrocs."
+          ],
+          "bonne_reponse": 2,
+          "explication": "Les victimes sont souvent recontactées par de faux services de récupération. Refusez pour ne pas être escroqué une seconde fois."
+        }
+      ],
+      "id": "bf78a875-231c-4f4a-b1ec-2760e0a97b28",
+      "slug": "faux-placement-financier-qui-promet-de-gros-gains-6ab9",
+      "statut": "brouillon",
+      "source_url": "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/fiches-reflexes/escroquerie-placement-financier",
+      "source_titre": "Que faire en cas d’escroquerie au placement financier ?",
+      "source_date": "2025-11-06 15:14:07",
+      "modele": "claude-opus-5-5",
+      "created_at": "2026-12-02T07:50:39.233Z"
+    },
+    {
+      "titre": "Faux RIB envoyé par un faux artisan",
+      "accroche": "Un escroc se fait passer pour quelqu'un que vous devez payer et vous envoie ses propres coordonnées bancaires.",
+      "canal": "email",
+      "scenario": "Vous attendez une facture de votre artisan, de votre notaire ou de votre propriétaire. Vous recevez un mail qui semble venir de lui. Il vous demande de payer par virement, avec un nouveau RIB (relevé d'identité bancaire) joint. En réalité, ce RIB appartient à un escroc qui a piraté une boîte mail.",
+      "signes": [
+        "Le message vous demande de payer sur un RIB que vous n'avez jamais utilisé.",
+        "On vous réclame le règlement d'un impayé par virement.",
+        "Une facture avec des coordonnées bancaires nouvelles est jointe au mail.",
+        "Un message vous demande votre mot de passe de messagerie."
+      ],
+      "reflexes": [
+        "Appelez votre créancier sur son numéro habituel avant tout virement.",
+        "Faites-lui confirmer le message et les coordonnées du RIB.",
+        "Ne donnez jamais votre mot de passe de messagerie suite à un message.",
+        "Utilisez un mot de passe différent pour chaque site."
+      ],
+      "si_victime": [
+        "Prévenez tout de suite votre banque pour bloquer le virement ou récupérer l'argent.",
+        "Prévenez la personne dont le nom a été utilisé : sa messagerie a peut-être été piratée.",
+        "Gardez les mails, factures et relevés de compte comme preuves.",
+        "Portez plainte au commissariat ou à la gendarmerie. France Victimes peut vous aider gratuitement au 116 006."
+      ],
+      "quiz": [
+        {
+          "question": "Vous recevez un mail de votre plombier avec sa facture et un nouveau RIB. Que faites-vous ?",
+          "choix": [
+            "Vous payez vite sur ce RIB pour ne pas être en retard.",
+            "Vous appelez votre plombier sur son numéro habituel pour vérifier.",
+            "Vous répondez au mail pour demander si le RIB est bon."
+          ],
+          "bonne_reponse": 1,
+          "explication": "Le mail peut venir d'un escroc qui a piraté la messagerie. Seul un appel au numéro habituel permet de vérifier."
+        },
+        {
+          "question": "Quel détail doit vous faire penser à une arnaque au faux RIB ?",
+          "choix": [
+            "On vous demande de payer sur un compte que vous n'avez jamais utilisé.",
+            "La facture correspond à des travaux réellement faits.",
+            "Le mail porte le nom de votre artisan."
+          ],
+          "bonne_reponse": 0,
+          "explication": "Un changement de coordonnées bancaires est le signe principal de cette arnaque. Le nom de l'artisan peut être usurpé."
+        },
+        {
+          "question": "Vous avez fait un virement sur un faux RIB. Quelle est la première chose à faire ?",
+          "choix": [
+            "Prévenir immédiatement votre banque.",
+            "Écrire à l'escroc pour lui demander de rembourser.",
+            "Attendre quelques jours pour voir si l'argent revient."
+          ],
+          "bonne_reponse": 0,
+          "explication": "Votre banque peut tenter de bloquer le virement ou demander le retour de l'argent. Il faut agir vite."
+        }
+      ],
+      "id": "825b3708-030b-4275-9afd-f0344bee489d",
+      "slug": "faux-rib-envoye-par-un-faux-artisan-0267",
+      "statut": "publiee",
+      "source_url": "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/fiches-reflexes/que-faire-en-cas-de-fraude-au-virement-ou-au-faux-rib",
+      "source_titre": "Que faire en cas de fraude au virement ou au « faux RIB » ?",
+      "source_date": "2023-05-25 08:01:21",
+      "modele": "claude-opus-5-5",
+      "created_at": "2026-12-02T07:50:52.325Z"
+    }
+  ],
+  "sources_ignorees": [
+    {
+      "source_url": "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/actualites/alerte-cyber-failles-de-securite-critiques-dans-php-202610",
+      "source_titre": "AlerteCyber : Failles de sécurité critiques dans PHP",
+      "raison": "Faille technique qui concerne les administrateurs de sites, pas les particuliers.",
+      "created_at": "2026-12-02T08:00:00.000Z"
+    },
+    {
+      "source_url": "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/actualites/cp-etude-2026-cybersecurite-collectivites",
+      "source_titre": "Cybermalveillance.gouv.fr dévoile sa 4e étude sur la maturité cyber des collectivités et publie avec l’AMF, un memento sur la cybersécurité à destination des communes rurales. Les 2 entités appellent les collectivités à engager les actions prioritaires face à cet enjeu sociétal.",
+      "raison": "L'article est un communiqué institutionnel. Il présente une étude sur la cybersécurité des collectivités et un mémento pour les communes rurales. Il ne décrit pas d'arnaque visant directement un particulier.",
+      "created_at": "2026-12-02T07:48:42.934Z"
+    },
+    {
+      "source_url": "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/actualites/17cyber-mairies-oise",
+      "source_titre": "Victime d’une cybermalveillance ? Le réflexe 17Cyber s’affiche désormais sur les sites internet des mairies de l’Oise",
+      "raison": "L'article est un communiqué institutionnel. Il annonce que près de 150 mairies de l'Oise affichent le service 17Cyber sur leur site internet. Il ne décrit pas une arnaque précise ni son déroulement pour un particulier. On ne peut donc pas en tirer une fiche de prévention.",
+      "created_at": "2026-12-02T07:48:46.596Z"
+    },
+    {
+      "source_url": "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/actualites/lettres-d-information",
+      "source_titre": "Lettres d’information",
+      "raison": "L'article est une page qui liste les lettres d'information de Cybermalveillance.gouv.fr. Il cite seulement des titres de sujets, comme le Black Friday, les faux votes sur WhatsApp ou le faux numéro d'opposition bancaire. Il ne décrit aucune arnaque en détail. Rédiger une fiche obligerait à inventer des informations absentes de l'article.",
+      "created_at": "2026-12-02T07:48:50.700Z"
+    },
+    {
+      "source_url": "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/actualites/alertecyber-failles-securite-php",
+      "source_titre": "Cybermalveillance.gouv.fr lance une AlerteCyber concernant deux failles de sécurité critiques dans PHP",
+      "raison": "L'article décrit des failles techniques dans le langage de programmation PHP. Il s'adresse surtout aux entreprises, collectivités et responsables de sites Internet, qui doivent faire des mises à jour. Il ne décrit pas d'arnaque visant directement un particulier âgé.",
+      "created_at": "2026-12-02T07:49:14.990Z"
+    },
+    {
+      "source_url": "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/alertes/alerte-cyber-3",
+      "source_titre": "AlerteCyber",
+      "raison": "L'article signale une faille technique dans le logiciel PHP, utilisé pour faire fonctionner des sites web. Cette alerte s'adresse aux administrateurs de serveurs et aux professionnels. Elle ne décrit pas d'arnaque visant directement un particulier.",
+      "created_at": "2026-12-02T07:49:18.379Z"
+    },
+    {
+      "source_url": "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/actualites/cybermois-2026-campagne",
+      "source_titre": "Cybermois 2026 : « Se Cyber Protéger, ce n’est pas si bête »",
+      "raison": "L'article présente une campagne institutionnelle de sensibilisation (Cybermois 2026). Il ne décrit aucune arnaque précise ni risque concret visant directement un particulier.",
+      "created_at": "2026-12-02T07:49:21.166Z"
+    },
+    {
+      "source_url": "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/actualites/cybertour-france-2026",
+      "source_titre": "CyberTour de France 2026 : le cybermois au plus près des territoires",
+      "raison": "L'article annonce une tournée d'événements de sensibilisation (CyberTour de France 2026). Il ne décrit aucune arnaque précise ni aucun risque concret visant un particulier.",
+      "created_at": "2026-12-02T07:49:23.512Z"
+    },
+    {
+      "source_url": "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/actualites/cp-cybermois-2026",
+      "source_titre": "Cybermois 2026 : près d’un Français sur deux désormais notifié suite à une violation de ses données",
+      "raison": "Cet article est un communiqué institutionnel. Il présente un baromètre et le programme du Cybermois 2026. Il ne décrit pas une arnaque précise. Il ne donne pas de scénario concret visant un particulier.",
+      "created_at": "2026-12-02T07:49:29.340Z"
+    },
+    {
+      "source_url": "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/actualites/enquete-collectivites-cybersecurite-2026",
+      "source_titre": "Cybermalveillance.gouv.fr lance une enquête auprès des collectivités de moins de 25 000 habitants",
+      "raison": "L'article annonce une enquête sur la cybersécurité destinée aux collectivités de moins de 25 000 habitants (élus, agents, secrétaires de mairie). Il ne décrit aucune arnaque ni aucun risque visant directement un particulier.",
+      "created_at": "2026-12-02T07:49:32.987Z"
+    },
+    {
+      "source_url": "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/actualites/alertecyber-faille-securite-critique-spip",
+      "source_titre": "Cybermalveillance.gouv.fr lance une AlerteCyber concernant une faille de sécurité critique dans SPIP",
+      "raison": "L'article est une alerte technique sur une faille de sécurité dans SPIP, un logiciel de création de sites web. Il s'adresse surtout aux entreprises, collectivités et administrateurs de sites. Il ne décrit pas une arnaque qui vise directement un particulier.",
+      "created_at": "2026-12-02T07:49:36.826Z"
+    },
+    {
+      "source_url": "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/actualites/alertecyber-faille-de-securite-critique-dans-spip-202608",
+      "source_titre": "AlerteCyber : Faille de sécurité critique dans SPIP",
+      "raison": "L'article signale une faille technique dans le logiciel SPIP, qui sert à gérer des sites internet. Il s'adresse aux administrateurs de sites. Il ne décrit pas une arnaque qui vise directement un particulier.",
+      "created_at": "2026-12-02T07:49:40.272Z"
+    },
+    {
+      "source_url": "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/actualites/alertecyber-microsoftsharepoint-0726",
+      "source_titre": "Cybermalveillance.gouv.fr lance une AlerteCyber concernant deux failles de sécurité critiques dans Microsoft SharePoint",
+      "raison": "Écarté par le filtre de mots-clés (sujet technique ou institutionnel).",
+      "created_at": "2026-12-02T07:50:10.191Z"
+    },
+    {
+      "source_url": "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/actualites/alertecyber-failles-de-securite-critiques-dans-sharepoint-202607",
+      "source_titre": "AlerteCyber : Failles de sécurité critiques dans Microsoft SharePoint",
+      "raison": "Écarté par le filtre de mots-clés (sujet technique ou institutionnel).",
+      "created_at": "2026-12-02T07:50:10.192Z"
+    },
+    {
+      "source_url": "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/actualites/alertecyber-wordpress",
+      "source_titre": "Cybermalveillance.gouv.fr lance une AlerteCyber concernant des failles de sécurité critiques dans WordPress",
+      "raison": "Écarté par le filtre de mots-clés (sujet technique ou institutionnel).",
+      "created_at": "2026-12-02T07:50:10.192Z"
+    },
+    {
+      "source_url": "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/actualites/alertecyber-failles-de-securite-critiques-dans-wordpress-202607",
+      "source_titre": "AlerteCyber : Failles de sécurité critiques dans WordPress",
+      "raison": "Écarté par le filtre de mots-clés (sujet technique ou institutionnel).",
+      "created_at": "2026-12-02T07:50:10.193Z"
+    },
+    {
+      "source_url": "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/actualites/mallettecyber-pro",
+      "source_titre": "Lancement de la MalletteCyber Pro pour sensibiliser les TPE-PME",
+      "raison": "Écarté par le filtre de mots-clés (sujet technique ou institutionnel).",
+      "created_at": "2026-12-02T07:50:10.193Z"
+    },
+    {
+      "source_url": "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/fiches-reflexes/usurpation-site-internet-professionnel",
+      "source_titre": "Usurpation d’identité professionnelle par un site Internet frauduleux, comment réagir ?",
+      "raison": "Écarté par le filtre de mots-clés (sujet technique ou institutionnel).",
+      "created_at": "2026-12-02T07:50:10.195Z"
+    },
+    {
+      "source_url": "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/fiches-reflexes/rancongiciels-ransomwares",
+      "source_titre": "Rançongiciel ou ransomware : que faire si votre organisation est victime d’une attaque ?",
+      "raison": "Écarté par le filtre de mots-clés (sujet technique ou institutionnel).",
+      "created_at": "2026-12-02T07:50:10.195Z"
+    },
+    {
+      "source_url": "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/fiches-reflexes/piratage-systeme-informatique-pro",
+      "source_titre": "Piratage d’un système informatique professionnel, que faire ?",
+      "raison": "Écarté par le filtre de mots-clés (sujet technique ou institutionnel).",
+      "created_at": "2026-12-02T07:50:10.195Z"
+    },
+    {
+      "source_url": "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/fiches-reflexes/defiguration-de-site-internet",
+      "source_titre": "Défiguration de site Internet, que faire ?",
+      "raison": "Écarté par le filtre de mots-clés (sujet technique ou institutionnel).",
+      "created_at": "2026-12-02T07:50:10.195Z"
+    },
+    {
+      "source_url": "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/fiches-reflexes/attaque-en-deni-de-service-ddos",
+      "source_titre": "Attaque DDoS, que faire ?",
+      "raison": "Écarté par le filtre de mots-clés (sujet technique ou institutionnel).",
+      "created_at": "2026-12-02T07:50:10.196Z"
+    },
+    {
+      "source_url": "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/fiches-reflexes/piratage-de-lespace-personnel-dun-recruteur-sur-les-sites-demplois",
+      "source_titre": "Que faire en cas de piratage de son espace recruteur sur un site d’emploi ?",
+      "raison": "Écarté par le filtre de mots-clés (sujet technique ou institutionnel).",
+      "created_at": "2026-12-02T07:50:10.196Z"
+    }
+  ]
+}
