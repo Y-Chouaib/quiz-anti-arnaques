@@ -6,6 +6,10 @@ Prototype réalisé par **Youssef Chouaib** pour accompagner ma candidature à l
 
 > ⚠️ Prototype personnel et **non officiel**. Il n'a aucun lien avec CLIC&MOI. Les contenus s'appuient sur les publications de [cybermalveillance.gouv.fr](https://www.cybermalveillance.gouv.fr), citées sur chaque fiche.
 
+## 👉 Démo en ligne : **[quiz-anti-arnaques.vercel.app](https://quiz-anti-arnaques.vercel.app)**
+
+*Version **hébergée uniquement pour le test**. Vous pouvez tout essayer, y compris publier ou rejeter des fiches dans [l'espace équipe](https://quiz-anti-arnaques.vercel.app/admin) : vos actions ne sont visibles que par vous et ne modifient rien. Seule la génération par l'IA y est désactivée, pour ne pas exposer de clé API. Pour la voir fonctionner, lancez le projet en local (section 2).*
+
 ![Page d'accueil](docs/accueil.png)
 
 ---
@@ -13,7 +17,7 @@ Prototype réalisé par **Youssef Chouaib** pour accompagner ma candidature à l
 ## Sommaire
 
 1. [L'idée en 30 secondes](#1-lidée-en-30-secondes)
-2. [Le tester sur votre ordinateur (5 minutes)](#2-le-tester-sur-votre-ordinateur-5-minutes)
+2. [Le tester sur votre ordinateur (5 minutes, optionnel)](#2-le-tester-sur-votre-ordinateur-5-minutes-optionnel)
 3. [Parcours de visite conseillé](#3-parcours-de-visite-conseillé)
 4. [Ce que le projet montre, par rapport à l'offre](#4-ce-que-le-projet-montre-par-rapport-à-loffre)
 5. [Comment ça marche](#5-comment-ça-marche)
@@ -37,7 +41,7 @@ Ernest publie déjà des quiz et un article par jour. Ce prototype propose d'**i
 
 ---
 
-## 2. Le tester sur votre ordinateur (5 minutes)
+## 2. Le tester sur votre ordinateur (5 minutes, optionnel)
 
 ### Ce qu'il faut installer (une seule fois)
 
@@ -78,6 +82,8 @@ Une exécution crée jusqu'à 3 fiches, en 1 à 3 minutes, pour quelques centime
 ---
 
 ## 3. Parcours de visite conseillé
+
+Ce parcours marche aussi bien sur la [démo en ligne](https://quiz-anti-arnaques.vercel.app) qu'en local.
 
 1. **Accueil** : l'exemple de SMS annoté montre le concept d'un coup d'œil. En dessous se trouvent l'arnaque du jour et les autres fiches.
 2. **Cliquez sur « Lire la fiche et faire le quiz »**. La fiche suit 3 étapes : *Comprendre → Reconnaître → S'entraîner*.
