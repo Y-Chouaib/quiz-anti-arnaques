@@ -1,7 +1,8 @@
 import type { Metadata, Viewport } from "next";
 import { Atkinson_Hyperlegible, Poppins } from "next/font/google";
 import Link from "next/link";
-import { ShieldCheck } from "@phosphor-icons/react/dist/ssr";
+import { Flask, ShieldCheck } from "@phosphor-icons/react/dist/ssr";
+import { estDemoEnLigne } from "@/lib/store";
 import { TailleTexte } from "./components/TailleTexte";
 import "./globals.css";
 
@@ -21,6 +22,17 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html lang="fr" className={`${atkinson.variable} ${poppins.variable}`}>
       <body>
         <a href="#contenu" className="lien-evitement">Aller au contenu</a>
+        {estDemoEnLigne() && (
+          <div className="bandeau-demo" role="note">
+            <div className="conteneur">
+              <Flask size={20} weight="bold" aria-hidden="true" />
+              <span>
+                <strong>Version de test</strong>, hébergée temporairement pour une démonstration. Vos actions (publication, rejet) sont
+                réinitialisées régulièrement.
+              </span>
+            </div>
+          </div>
+        )}
         <header className="entete">
           <div className="conteneur">
             <Link href="/" className="marque" aria-label="Quiz anti-arnaques, accueil">

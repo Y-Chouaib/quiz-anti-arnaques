@@ -61,15 +61,27 @@ interface FichierDonnees {
   sources_ignorees: SourceIgnoree[];
 }
 
+const FICHIER_SOURCE = path.join(process.cwd(), "data", "fiches.json");
+
+/**
+ * Sur Vercel, le disque est en lecture seule : la démo en ligne travaille sur une copie
+ * dans /tmp, réinitialisée à chaque redémarrage de l'instance. Parfait pour un test,
+ * pas pour la production (utiliser Supabase).
+ */
+export const estDemoEnLigne = () => Boolean(process.env.VERCEL);
+
 class FileStore implements Store {
-  private fichier = path.join(process.cwd(), "data", "fiches.json");
+  private fichier = estDemoEnLigne() ? "/tmp/quiz-anti-arnaques/fiches.json" : FICHIER_SOURCE;
 
   private async lire(): Promise<FichierDonnees> {
-    try {
-      return JSON.parse(await fs.readFile(this.fichier, "utf8"));
-    } catch {
-      return { fiches: [], sources_ignorees: [] };
+    for (const f of [this.fichier, FICHIER_SOURCE]) {
+      try {
+        return JSON.parse(await fs.readFile(f, "utf8"));
+      } catch {
+        /* fichier absent : on essaie le suivant */
+      }
     }
+    return { fiches: [], sources_ignorees: [] };
   }
   private async ecrire(d: FichierDonnees) {
     await fs.mkdir(path.dirname(this.fichier), { recursive: true });
