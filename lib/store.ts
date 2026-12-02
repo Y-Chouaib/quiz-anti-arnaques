@@ -63,25 +63,18 @@ interface FichierDonnees {
 
 const FICHIER_SOURCE = path.join(process.cwd(), "data", "fiches.json");
 
-/**
- * Sur Vercel, le disque est en lecture seule : la démo en ligne travaille sur une copie
- * dans /tmp, réinitialisée à chaque redémarrage de l'instance. Parfait pour un test,
- * pas pour la production (utiliser Supabase).
- */
+/** Vrai sur Vercel : le site en ligne est une version de test, pas la production. */
 export const estDemoEnLigne = () => Boolean(process.env.VERCEL);
 
 class FileStore implements Store {
-  private fichier = estDemoEnLigne() ? "/tmp/quiz-anti-arnaques/fiches.json" : FICHIER_SOURCE;
+  private fichier = FICHIER_SOURCE;
 
-  private async lire(): Promise<FichierDonnees> {
-    for (const f of [this.fichier, FICHIER_SOURCE]) {
-      try {
-        return JSON.parse(await fs.readFile(f, "utf8"));
-      } catch {
-        /* fichier absent : on essaie le suivant */
-      }
+  protected async lire(): Promise<FichierDonnees> {
+    try {
+      return JSON.parse(await fs.readFile(this.fichier, "utf8"));
+    } catch {
+      return { fiches: [], sources_ignorees: [] };
     }
-    return { fiches: [], sources_ignorees: [] };
   }
   private async ecrire(d: FichierDonnees) {
     await fs.mkdir(path.dirname(this.fichier), { recursive: true });
@@ -118,14 +111,51 @@ class FileStore implements Store {
   }
 }
 
+const COOKIE_DEMO = "demo-statuts";
+const STATUTS: Statut[] = ["brouillon", "publiee", "rejetee"];
+
+/**
+ * Démo en ligne (Vercel) : les données de départ sont en lecture seule et chaque visiteur
+ * a son propre bac à sable. Ses publications/rejets sont gardés dans un cookie : fiable
+ * quelle que soit l'instance serveur qui répond, et sans effet sur les autres visiteurs.
+ */
+class DemoStore extends FileStore {
+  private async modifs(): Promise<Record<string, Statut>> {
+    const { cookies } = await import("next/headers");
+    try {
+      const brut = JSON.parse((await cookies()).get(COOKIE_DEMO)?.value ?? "{}");
+      return Object.fromEntries(Object.entries(brut).filter(([, v]) => STATUTS.includes(v as Statut))) as Record<string, Statut>;
+    } catch {
+      return {};
+    }
+  }
+  protected async lire(): Promise<FichierDonnees> {
+    const [d, m] = await Promise.all([super.lire(), this.modifs()]);
+    return { ...d, fiches: d.fiches.map((f) => (m[f.id] ? { ...f, statut: m[f.id] } : f)) };
+  }
+  async changerStatut(id: string, statut: Statut) {
+    const { cookies } = await import("next/headers");
+    const m = await this.modifs();
+    m[id] = statut;
+    (await cookies()).set(COOKIE_DEMO, JSON.stringify(m), { httpOnly: true, sameSite: "lax", path: "/", maxAge: 60 * 60 * 24 * 7 });
+  }
+  async ajouter(): Promise<void> {
+    throw new Error("Ajout désactivé sur la version de test en ligne");
+  }
+  async ignorer(): Promise<void> {
+    throw new Error("Écriture désactivée sur la version de test en ligne");
+  }
+}
+
 let instance: Store | null = null;
 
 export function getStore(): Store {
   if (instance) return instance;
   const url = process.env.SUPABASE_URL;
   const key = process.env.SUPABASE_SERVICE_ROLE_KEY;
-  instance = url && key ? new SupabaseStore(createClient(url, key, { auth: { persistSession: false } })) : new FileStore();
+  instance = url && key ? new SupabaseStore(createClient(url, key, { auth: { persistSession: false } })) : estDemoEnLigne() ? new DemoStore() : new FileStore();
   return instance;
 }
 
-export const modeStockage = () => (process.env.SUPABASE_URL && process.env.SUPABASE_SERVICE_ROLE_KEY ? "Supabase" : "fichier local");
+export const modeStockage = () =>
+  process.env.SUPABASE_URL && process.env.SUPABASE_SERVICE_ROLE_KEY ? "Supabase" : estDemoEnLigne() ? "démo (bac à sable)" : "fichier local";

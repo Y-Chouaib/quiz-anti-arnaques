@@ -27,8 +27,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             <div className="conteneur">
               <Flask size={20} weight="bold" aria-hidden="true" />
               <span>
-                <strong>Version de test</strong>, hébergée temporairement pour une démonstration. Vos actions (publication, rejet) sont
-                réinitialisées régulièrement.
+                <strong>Version de test</strong>, hébergée uniquement pour une démonstration. Vos actions (publier, rejeter) ne
+                sont visibles que par vous et ne modifient pas les données.
               </span>
             </div>
           </div>
